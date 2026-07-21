@@ -124,11 +124,11 @@ int main() {
         printf("Draws: %d\n\n", draws);
 
         if (p1_wins > p2_wins) {
-            printf("🏆 %s WINS THE SERIES! 🏆\n", name1);
+            printf(" %s WINS THE SERIES! \n", name1);
         } else if (p2_wins > p1_wins) {
-            printf("🏆 %s WINS THE SERIES! 🏆\n", name2);
+            printf(" %s WINS THE SERIES! \n", name2);
         } else {
-            printf("🤝 THE SERIES ENDS IN A TIE! 🤝\n");
+            printf(" THE SERIES ENDS IN A TIE! \n");
         }
         printf("===============================\n");
 
